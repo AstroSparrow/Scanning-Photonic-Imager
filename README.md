@@ -104,6 +104,30 @@ And we will (Hopefully) have an Image of the Scene using just LDRs as the Light 
 More to come soon...
 
 
+## Bill of Materials (BOM) for the Project as of now
+
+
+| Part | Type | Qty. | Unit price (INR) | Line total (INR) | Vendor | Funding | Notes |
+|---|---|---:|---:|---:|---|---|---|
+| [MG90 Servo Motor](https://robocraze.com/products/mg90s-servo-motor?_pos=1&_sid=32c8a2bdf&_ss=r) | Part | 3 | 159 | 477 | Robocraze | Grant | Y-Axis and X-Rotation Movement |
+| [Arduino Nano R3](https://robocraze.com/products/nano-development-board-compatible-with-arduino?_pos=14&_sid=9fd428341&_ss=r) | Part | 1 | 229 | 229 | Robocraze | Already own | Main Microcontroller |
+| [SMPS 12v 10A Powersupply](https://robocraze.com/products/12v-10a-smps-power-supply?_pos=5&_sid=53cb19bf8&_ss=r) | Part | 1 | 685 | 685 | Robocraze | Grant | Primary Powersupply |
+| [Colour Filter Set](https://www.amazon.in/SHOPEE-Filter-Accessory-Yellow-Orange/dp/B078NGTJZ4) | Part | 1 | 899 | 899 | Amazon | Grant | Better Colour Filters for the Project than Gelatin Sheets |
+| [MG90 Servo Motor](https://robocraze.com/products/mg90s-servo-motor?_pos=1&_sid=32c8a2bdf&_ss=r) | Part | 1 | 159 | 159 | Robocraze | Already own | Y-Axis and X-Rotation Movement |
+| [12A DC-DC Buck Converter](https://robocraze.com/products/12a-300w-dc-dc-buck-converter-step-down-power-module-7-32v-to-0-8-28v?_pos=1&_sid=d64e1d3f3&_ss=r) | Part | 1 | 259 | 259 | Robocraze | Grant | SMPS to Other Circutry Power Delivery |
+| [Linear Guide Rods](https://robocraze.com/products/6mm-smooth-rod-300mm-stainless-steel-linear-shaft?_pos=1&_sid=bdcfc6bc9&_ss=r) | Part | 2 | 149 | 298 | Robocraze | Grant | Guide Rods for the Linear Servo |
+| [Light Dependent Resistors](https://robocraze.com/products/light-sensitive-photoresistor-ldr-small?_pos=2&_sid=465a049b7&_ss=r) | Part | 10 | 36 | 360 | Robocraze | Already own | Current Main Light Sensors that the Design is Built Around |
+| [3D Printed Parts for the Project](https://robu.in/product/3d-printing-service1/) | 3D printed | 1 | 448 | 448 | Robu.in | Grant | The Main Structural Parts of the Project |
+| Jumper Wires | Part | — | — | — | Local Store | Already own | The Wires for the Project |
+| [Breadboard](https://robocraze.com/products/half-breadboard?_pos=1&_sid=089c80162&_ss=r) | Part | 1 | 39 | 39 | Robocraze | Already own | The "PCB" Equivalent for my Project |
+| [LM2596 DC-DC Buck Converter](https://robocraze.com/products/lm2596-dc-dc-step-down-buck-module-with-display?_pos=2&_psq=DC-DC+Buck&_psid=40f60f8ba&_ss=e) | Part | 1 | 126 | 126 | Robocraze | Already own | The Buck Converter i own, That isn't sufficient for the Project anymore |
+| Gelatin Sheets | Part | 4 | 10 | 40 | Local Store | Already own | My old (Inefficient) Colour Filters |
+
+**Total BOM cost:** ₹4019  
+**Grant-funded total:** ₹3066
+
+
+
 ## License
 This project is licensed under the MIT License. 
 Suggestions, Ideas, and Feedback are always Welcome! :)
