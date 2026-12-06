@@ -17,6 +17,17 @@
 **SPI (Scanning Photonic Imager)** is an experimental Arduino-based imaging Project that constructs images by scanning a scene with a mechanically moving light sensor.
 The (Initial) goal is to explore how an image can be constructed using a Single Set of Light sensors.
 
+
+## The Planned SPI Circuit and 3D Model
+
+**Planned 3D Model for SPI**
+![Planned SPI 3D Model (How SPI is supposed to look)](Images/SPI_Design(Unannotated).png)
+
+**Planned SPI Circuit Diagram**
+![Planned SPI Circuit (With LDR's and Servos)](CircuitDiagrams/Planned%20SPI%20Circuit.svg)
+
+
+
 ## Backstory
 Around a year ago, I was opening up my Android phone to fix some issue with it, When i happened to remove one of its cameras and was kinda amazed at how small the thing that gives "Eyesight" to my phone was.
 
@@ -64,8 +75,11 @@ And we will (Hopefully) have an Image of the Scene using just LDRs as the Light 
 
 ## Repo Index
 - **You can get more info on the project from the `Docs` folder**
-- **All the code files used in this Project are available in the `Code` folder**
+- **All the code files used in this Project are available in the `Code (Firmware)` folder**
 - **Experiment Notes, Experiment Results, Circut Diagrams, etc from the completed "Tests" are available in the `Experiments` folder**
+- **New .Step files and 3D Designs for SPI have been added to the `3D Designs (CAD)` folder**
+- **The Circuit Diagrams for the Project can be found in the `CircuitDiagrams` Folder**
+- **The Images for the Project (And the banner) can be found in the `Images` Folder**
 
 
 ## Currently Working on
