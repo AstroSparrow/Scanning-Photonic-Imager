@@ -24,7 +24,7 @@ The (Initial) goal is to explore how an image can be constructed using a Single 
 ![Planned SPI 3D Model (How SPI is supposed to look)](Images/SPI_Design(Unannotated).png)
 
 **Planned SPI Circuit Diagram**
-[![Planned SPI Circuit (With LDR's and Servos)](CircuitDiagrams/SPI%20Planned%20Circuit%20Diagram.png)](https://cdn.hackclub.com/01a24ef6-4db5-7728-9b0d-47bd6a6068c2/SPI%20Planned%20Circuit%20Diagram.svg)
+[![Planned SPI Circuit (With LDR's and Servos)](CircuitDiagrams/SPI%20Planned%20Circuit%20Diagram.png)](https://cdn.hackclub.com/01a24eff-1045-7f1d-8395-f971169bc9dd/SPI%20Planned%20Circuit%20Diagram.svg)
 
 **(Note: There is some issue with GitHub rendering the .svg file for the Circuit Diagram, So I have attached a .png for the Diagram instead. If you want to view the .svg file under the `CircuitDiagrams` Folder, You can download the raw file and view it that way)**
 
