@@ -21,7 +21,11 @@ The (Initial) goal is to explore how an image can be constructed using a Single 
 ## The Planned SPI Circuit and 3D Model
 
 **Planned 3D Model for SPI**
-![Planned SPI 3D Model (How SPI is supposed to look)](Images/SPI_Design(Unannotated).png)
+![SPI 3D CAD Model (How SPI is supposed to look)](Images/SPI-InitialDesign.png)
+![SPI Assembly Drawings](Images/SPI-InitialDesignDrawings.png)
+
+### The Designed 3D Model Document on Onshape is available [here](https://cad.onshape.com/documents/50b3dd44246b0e932340e750/w/681e244e609d39fa4499b8a3/e/9a3e131606b6e690ea84dbf4?renderMode=0&uiState=6b1c659b32b4e31b17e7244a)
+
 
 **Planned SPI Circuit Diagram**
 [![Planned SPI Circuit (With LDR's and Servos)](CircuitDiagrams/SPI%20Planned%20Circuit%20Diagram.png)](https://cdn.hackclub.com/01a24eff-1045-7f1d-8395-f971169bc9dd/SPI%20Planned%20Circuit%20Diagram.svg)
